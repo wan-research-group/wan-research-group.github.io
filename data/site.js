@@ -10,6 +10,7 @@ window.SITE = {
   expansion: "Computing for AI, and AI for Computing",
   institution: "Columbia University",
   department: "Department of Computer Science",
+  affiliatedDepartment: "Department of Electrical Engineering (Affiliated)",
   tagline: "Computing for AI, and AI for Computing, co-designed across architecture, systems, and silicon.",
   description:
     "We are a research group at Columbia University building computing systems for emerging AI, and developing agentic AI that designs computing systems.",

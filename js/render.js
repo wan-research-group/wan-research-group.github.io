@@ -95,7 +95,7 @@
       <div class="footer-inner">
         <div>
           <h4>${esc(S.name)}</h4>
-          <p>${esc(S.expansion)}<br>${esc(S.department)}<br>${esc(S.institution)}<br>${esc(S.address)}</p>
+          <p>${esc(S.expansion)}<br>${esc(S.department)}${S.affiliatedDepartment ? `<br>${esc(S.affiliatedDepartment)}` : ""}<br>${esc(S.institution)}<br>${esc(S.address)}</p>
         </div>
         <div>
           <h4>Contact</h4>
@@ -513,7 +513,7 @@
         <div class="pi-photo"><img src="${esc(pi.photo)}" alt="${esc(pi.name)}"></div>
         <div>
           <div class="pi-name">${esc(pi.name)}</div>
-          <div class="pi-role">${esc(pi.role)}, ${esc(S.department)}, ${esc(S.institution)}</div>
+          <div class="pi-role">${esc(pi.role)} at ${esc(S.institution)}<br>${esc(S.department)}${S.affiliatedDepartment ? `<br>${esc(S.affiliatedDepartment)}` : ""}</div>
           <div class="pi-bio">${pi.bio.map((p) => `<p>${esc(p)}</p>`).join("")}</div>
           <div class="pi-links">${Object.entries(pi.links)
             .map(([k, v]) => `<a href="${esc(v)}">${esc(k)}</a>`)
