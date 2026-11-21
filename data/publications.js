@@ -21,6 +21,22 @@ window.PUBLICATIONS = [
   },
   // ---------------- 2026 ----------------
   {
+    id: "manufacturing-differential-sparsity",
+    title: "Manufacturing Differential Sparsity: Planner-Hardware Co-Design for Efficient World Model Planning",
+    authors: "Wenbo Zhu, Paul Yi-Chia Chen, Yuanhan Li, Zishen Wan, Christopher Torng",
+    venue: "arXiv", venueFull: "arXiv preprint (arXiv:2611.22483)",
+    year: 2026, type: "preprint", tags: ["architecture"],
+    links: { Paper: "https://arxiv.org/pdf/2611.22483" },
+  },
+  {
+    id: "nn-clean",
+    title: "Neural Network-Assisted CLEAN for Efficient Multipath Parameter Estimation in MIMO Systems",
+    authors: "Chaofan Deng, Linyu Sun, Jaeho Lee, Zishen Wan, Arijit Raychowdhury",
+    venue: "arXiv", venueFull: "arXiv preprint (arXiv:2611.13298)",
+    year: 2026, type: "preprint", tags: ["systems"],
+    links: { Paper: "https://arxiv.org/pdf/2611.13298" },
+  },
+  {
     id: "carve",
     title: "CARVE: Breaking Data Barriers in Chip Placement by Harnessing Reusable Expertise",
     authors: "Jiefu Zhang, Haixiang Sun, Yang Xu, Vaneet Aggarwal, Zishen Wan",
