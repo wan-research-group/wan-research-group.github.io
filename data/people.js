@@ -145,7 +145,7 @@ window.PEOPLE = {
           photo: "assets/yichong_zhang.jpg",
           email: "yichongzhang@gmail.com",
           links: {
-            Website: "https://et823828.github.io/Personal_website/",
+            Website: "https://yichongzhang1116.github.io/",
             Scholar: "https://scholar.google.com/citations?user=B-Io7DoAAAAJ&hl=en&oi=ao",
           },
         },
