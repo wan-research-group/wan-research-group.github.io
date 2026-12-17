@@ -21,6 +21,14 @@ window.PUBLICATIONS = [
   },
   // ---------------- 2026 ----------------
   {
+    id: "archeval-v1",
+    title: "ArchEval v1: Evaluating AI Agents on Open-Ended Computer Architecture Design",
+    authors: "Chenyu Wang*, Zishen Wan*, Andrew Cheng, Minxing Chu, Steven Dillmann, Haebin Do, Varun Gohil, Haiyue Ma, Jeffrey Ma, Shvetank Prakash, Zhenting Qi, Jiahe Shi, Genhao Zhang, Yichong Zhang, Yiwei Zhao, David Brooks, Gu-Yeon Wei, Abraham Gonzalez, Akanksha Jain, Parthasarathy Ranganathan, Yilun Du, Vijay Janapa Reddi",
+    venue: "arXiv", venueFull: "arXiv preprint (arXiv:2612.21142)",
+    year: 2026, type: "preprint", tags: ["architecture", "arch2"], selected: true, featured: true,
+    links: { Paper: "https://arxiv.org/pdf/2612.21142", "Project Website": "https://comp-archeval.org/" },
+  },
+  {
     id: "manufacturing-differential-sparsity",
     title: "Manufacturing Differential Sparsity: Planner-Hardware Co-Design for Efficient World Model Planning",
     authors: "Wenbo Zhu, Paul Yi-Chia Chen, Yuanhan Li, Zishen Wan, Christopher Torng",
@@ -211,7 +219,7 @@ window.PUBLICATIONS = [
   },
   {
     id: "archeval",
-    title: "ArchEval: Measuring AI Agents as Computer Architects",
+    title: "ArchEval v0.5: Measuring AI Agents as Computer Architects",
     authors: "Chenyu Wang*, Zishen Wan*, Jeffrey Ma, Shvetank Prakash, Zhenting Qi, Haebin Do, Andy Cheng, Arya Tschand, Jiahe Shi, Yilun Du, Vijay Janapa Reddi",
     venue: "ISCA Workshop", venueFull: "Architecture 2.0 Workshop at ISCA 2026 (arXiv:2607.03601)",
     year: 2026, type: "preprint", tags: ["arch2"], selected: true, featured: true,

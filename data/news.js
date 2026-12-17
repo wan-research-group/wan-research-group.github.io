@@ -9,6 +9,11 @@
 window.NEWS = [
   // ---------------- 2026 ----------------
   {
+    date: "2026-12",
+    tag: "Paper",
+    text: "We release [ArchEval v1](https://arxiv.org/pdf/2612.21142) to evaluate AI agents on open-ended computer architecture design.",
+  },
+  {
     date: "2026-11",
     tag: "Paper",
     text: "Our work “HE-Guard: Efficient Fault Recovery for Reliable Homomorphic Encryption Accelerators” is accepted to **HPCA 2027**.",
@@ -66,7 +71,7 @@ window.NEWS = [
   {
     date: "2026-06",
     tag: "Paper",
-    text: "We present [ArchEval: Measuring AI Agents as Computer Architects](https://arxiv.org/pdf/2607.03601) at the Architecture 2.0 Workshop at **ISCA 2026**.",
+    text: "We present [ArchEval v0.5: Measuring AI Agents as Computer Architects](https://arxiv.org/pdf/2607.03601) at the Architecture 2.0 Workshop at **ISCA 2026**.",
   },
   {
     date: "2026-06",

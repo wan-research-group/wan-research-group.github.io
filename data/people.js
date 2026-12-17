@@ -248,5 +248,5 @@ window.PEOPLE = {
   // "Jiefu Zhang" is the byline of the "Jiefu (Jeff) Zhang" card above;
   // the card deliberately avoids the bare string "Jeff Zhang" so that
   // Prof. Jeff Zhang (ASU), a collaborator on Arborist, is not bolded.
-  boldAlso: ["Jiefu Zhang", "Hanchen Yang"],
+  boldAlso: ["Jiefu Zhang", "Hanchen Yang", "Genhao Zhang"],
 };
