@@ -21,6 +21,14 @@ window.PUBLICATIONS = [
   },
   // ---------------- 2026 ----------------
   {
+    id: "symbiosys",
+    title: "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity",
+    authors: "Yufan Du, Yuhang Du, Chengxuan Wang, Zishen Wan, Shan Yu, Xuanfei Ren, Zifan He, Zijian Ding, Blaise Tine, Jason Cong",
+    venue: "arXiv", venueFull: "arXiv preprint (arXiv:2612.32668)",
+    year: 2026, type: "preprint", tags: ["systems"],
+    links: { Paper: "https://arxiv.org/pdf/2612.32668", Code: "https://github.com/Yufan-Du/SymbioSys-LLM-Serving" },
+  },
+  {
     id: "archeval-v1",
     title: "ArchEval v1: Evaluating AI Agents on Open-Ended Computer Architecture Design",
     authors: "Chenyu Wang*, Zishen Wan*, Andrew Cheng, Minxing Chu, Steven Dillmann, Haebin Do, Varun Gohil, Haiyue Ma, Jeffrey Ma, Shvetank Prakash, Zhenting Qi, Jiahe Shi, Genhao Zhang, Yichong Zhang, Yiwei Zhao, David Brooks, Gu-Yeon Wei, Abraham Gonzalez, Akanksha Jain, Parthasarathy Ranganathan, Yilun Du, Vijay Janapa Reddi",
