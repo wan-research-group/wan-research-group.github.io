@@ -16,7 +16,7 @@ window.RESEARCH = [
     long:
       "Emerging intelligence does not run well on yesterday's hardware. We design domain-specific and adaptive architectures for physical, embodied, neuro-symbolic, and reasoning workloads, spanning accelerators, memory systems, and heterogeneous platforms, so that perception, planning, and “System-2” reasoning are no longer the bottlenecks of intelligent machines. In the reverse direction, we also use AI agents for architecture design space exploration, generation, and evaluation.",
     keywords: ["Accelerators", "Software-hardware co-design", "Heterogeneous architecture", "Memory", "Dataflow"],
-    pubs: ["reason", "compositional-ai", "cogsys", "nsflow", "arborist", "rtgs", "autopilot"],
+    pubs: ["he-guard", "reason", "compositional-ai", "cogsys", "nsflow", "arborist", "rtgs", "autopilot"],
   },
   {
     id: "systems",
@@ -27,7 +27,7 @@ window.RESEARCH = [
     long:
       "From cooperative robot teams to multi-agent LLM workflows, emerging AI applications stress every layer of the system stack: long-horizon planning, tightly coupled perception-cognition-action loops, and strict real-time budgets. We build the workload characterizations, benchmarks, runtime and serving systems, and cross-layer co-designs that make these applications efficient, scalable, and reliable, from edge devices to serving clusters. We also develop agentic methods for system modeling, optimization, and operation.",
     keywords: ["Agentic serving", "Workload characterization", "Reliability", "System co-design", "GPU/CPU/NPU/TPU"],
-    pubs: ["he-guard", "embodiedperf", "create", "reca", "dyserve", "faster-moa", "slm-mux", "genai-embodied-systems", "mulberry"],
+    pubs: ["embodiedperf", "create", "reca", "dyserve", "faster-moa", "slm-mux", "mulberry"],
   },
   {
     id: "chips",
@@ -49,6 +49,6 @@ window.RESEARCH = [
     long:
       "If AI is reshaping every field, computing system design should be no exception. We study how LLM-based agents can act as computer architects: benchmarks that measure their architectural reasoning, simulator-in-the-loop agents that explore design spaces with auditable traces, and multi-agent flows that draft ISA extensions and hardware. The long-term vision is a co-evolution loop where hardware, systems, and AI agents co-design, co-reason, and co-evolve.",
     keywords: ["LLM agents", "Design space exploration", "Benchmarks", "Hardware generation", "Verification"],
-    pubs: ["archeval-v1", "archeval", "agentdse", "quarch", "hawkeye", "lace", "hdlxgraph", "genai-systems"],
+    pubs: ["archeval-v1", "agentdse", "quarch", "hawkeye", "lace", "genai-systems"],
   },
 ];

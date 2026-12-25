@@ -251,8 +251,8 @@ window.PUBLICATIONS = [
   },
   {
     id: "dyserve",
-    title: "Dyserve: A Workflow-Aware Serving Layer for Agentic Applications",
-    authors: "Jiayi Qian, Zishen Wan, Hanchen Yang, Chun Tao, Souvik Kundu, Tushar Krishna",
+    title: "Dyserve: Serving Agentic Workflows with a Physical-Plan Compiler and Adaptive Runtime",
+    authors: "Jiayi Qian, Yichong Zhang, Hanchen Yang, Chun Tao, Souvik Kundu, Zishen Wan, Tushar Krishna",
     venue: "SCALE @ ICML", venueFull: "SCALE Workshop at ICML 2026 (arXiv:2607.02942)",
     year: 2026, type: "preprint", tags: ["systems"], selected: true, featured: true,
     links: { Paper: "https://arxiv.org/pdf/2607.02942" },

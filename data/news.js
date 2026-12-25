@@ -11,12 +11,12 @@ window.NEWS = [
   {
     date: "2026-12",
     tag: "Paper",
-    text: "We release [EmbodiedPerf](https://arxiv.org/pdf/2612.40954), a benchmark suite for evaluating latency and energy efficiency in physical AI systems.",
+    text: "We release [EmbodiedPerf](https://arxiv.org/pdf/2612.40954), a benchmark suite for evaluating latency and efficiency in physical AI systems.",
   },
   {
     date: "2026-12",
     tag: "Paper",
-    text: "We release [ArchEval v1](https://arxiv.org/pdf/2612.21142), a benchmark suite for evaluating AI agents on open-ended computer architecture design.",
+    text: "We release [ArchEval v1](https://arxiv.org/pdf/2612.21142), a benchmark suite for evaluating AI agents on computer architecture design.",
   },
   {
     date: "2026-11",
@@ -36,7 +36,7 @@ window.NEWS = [
   {
     date: "2026-09",
     tag: "Paper",
-    text: "Our work [CoCoSys: The Co-Design of Cognitive AI from Algorithms to Systems](https://zishenwan.github.io/publication/IEEE_Micro_2026_CoCoSys.pdf) is accepted to **IEEE Micro**.",
+    text: "Two works, [CoCoSys: The Co-Design of Cognitive AI from Algorithms to Systems](https://zishenwan.github.io/publication/IEEE_Micro_2026_CoCoSys.pdf) and [Architecture 2.0: When Artificial Intelligence Starts Designing the Chips](https://ieeexplore.ieee.org/document/11668586), are accepted to **IEEE Micro**.",
   },
   {
     date: "2026-09",
@@ -46,12 +46,12 @@ window.NEWS = [
   {
     date: "2026-09",
     tag: "Teaching",
-    text: "Zishen is teaching [COMS 6998: AI-Native Computing](https://wan-research-group.github.io/coms6998-f26/) (Hardware for AI, AI for Hardware) at Columbia in Fall 2026.",
+    text: "Zishen is teaching [COMS 6998: AI-Native Computing](https://wan-research-group.github.io/coms6998-f26/) (Hardware for AI, AI for Hardware) in Fall 2026.",
   },
   {
     date: "2026-08",
     tag: "Lab",
-    text: "Zishen joins the [Department of Computer Science at Columbia University](https://www.cs.columbia.edu/) as an Assistant Professor, and the Wan Lab officially launches! We are recruiting PhD students (Fall 2027), postdocs, and visiting students. See [Join Us](join.html).",
+    text: "Zishen joins the [Department of Computer Science at Columbia University](https://www.cs.columbia.edu/) as an Assistant Professor, and the Wan Lab officially launches! We are recruiting PhD students, postdocs, and visiting students. See [Join Us](join.html).",
   },
   {
     date: "2026-07",
@@ -71,7 +71,7 @@ window.NEWS = [
   {
     date: "2026-07",
     tag: "Paper",
-    text: "We present [Dyserve: A Workflow-Aware Serving Layer for Agentic Applications](https://arxiv.org/pdf/2607.02942) at the SCALE Workshop at **ICML 2026**.",
+    text: "We present [Dyserve: Serving Agentic Workflows with a Physical-Plan Compiler and Adaptive Runtime](https://arxiv.org/pdf/2607.02942) at the SCALE Workshop at **ICML 2026**.",
   },
   {
     date: "2026-06",
