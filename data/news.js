@@ -11,7 +11,12 @@ window.NEWS = [
   {
     date: "2026-12",
     tag: "Paper",
-    text: "We release [ArchEval v1](https://arxiv.org/pdf/2612.21142) to evaluate AI agents on open-ended computer architecture design.",
+    text: "We release [EmbodiedPerf](https://arxiv.org/pdf/2612.40954), a benchmark suite for evaluating latency and energy efficiency in physical AI systems.",
+  },
+  {
+    date: "2026-12",
+    tag: "Paper",
+    text: "We release [ArchEval v1](https://arxiv.org/pdf/2612.21142), a benchmark suite for evaluating AI agents on open-ended computer architecture design.",
   },
   {
     date: "2026-11",
@@ -253,7 +258,7 @@ window.NEWS = [
   {
     date: "2025-03",
     tag: "Paper",
-    text: "Our work [Generative AI in Embodied Systems: System-Level Analysis of Performance, Efficiency and Scalability](https://arxiv.org/pdf/2504.18945) is accepted to **ISPASS 2025**.",
+    text: "Our work on [embodied AI system characterization](https://arxiv.org/pdf/2504.18945) is accepted to **ISPASS 2025**.",
   },
   {
     date: "2025-03",

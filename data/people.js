@@ -184,7 +184,7 @@ window.PEOPLE = {
     {
       name: "Yuhang Du", years: "2024-2026",
       background: "B.S., Fudan",
-      highlight: "ReCA (ASPLOS'25), EmbodiedPerf (ISPASS'25)",
+      highlight: "ReCA (ASPLOS'25), Embodied AI System Characterization (ISPASS'25)",
       next: "Ph.D., UCLA",
     },
     {

@@ -21,6 +21,14 @@ window.PUBLICATIONS = [
   },
   // ---------------- 2026 ----------------
   {
+    id: "embodiedperf",
+    title: "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+    authors: "Yichong Zhang*, Jiayi Qian*, Yanxiang Zhu, Zizhuo Wang, Jason Jabbour, Zishen Wan",
+    venue: "arXiv", venueFull: "arXiv preprint (arXiv:2612.40954)",
+    year: 2026, type: "preprint", tags: ["systems", "architecture"], selected: true, featured: true,
+    links: { Paper: "https://arxiv.org/pdf/2612.40954", "Project Website": "https://wan-research-group.github.io/EmbodiedPerf/", Code: "https://github.com/wan-research-group/EmbodiedPerf" },
+  },
+  {
     id: "symbiosys",
     title: "SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity",
     authors: "Yufan Du, Yuhang Du, Chengxuan Wang, Zishen Wan, Shan Yu, Xuanfei Ren, Zifan He, Zijian Ding, Blaise Tine, Jason Cong",
@@ -34,7 +42,7 @@ window.PUBLICATIONS = [
     authors: "Chenyu Wang*, Zishen Wan*, Andrew Cheng, Minxing Chu, Steven Dillmann, Haebin Do, Varun Gohil, Haiyue Ma, Jeffrey Ma, Shvetank Prakash, Zhenting Qi, Jiahe Shi, Genhao Zhang, Yichong Zhang, Yiwei Zhao, David Brooks, Gu-Yeon Wei, Abraham Gonzalez, Akanksha Jain, Parthasarathy Ranganathan, Yilun Du, Vijay Janapa Reddi",
     venue: "arXiv", venueFull: "arXiv preprint (arXiv:2612.21142)",
     year: 2026, type: "preprint", tags: ["architecture", "arch2"], selected: true, featured: true,
-    links: { Paper: "https://arxiv.org/pdf/2612.21142", "Project Website": "https://comp-archeval.org/" },
+    links: { Paper: "https://arxiv.org/pdf/2612.21142", "Project Website": "https://comp-archeval.org/", Code: "https://github.com/billwang485/ArchEval-Bench" },
   },
   {
     id: "manufacturing-differential-sparsity",
@@ -339,7 +347,7 @@ window.PUBLICATIONS = [
     links: { Paper: "https://arxiv.org/pdf/2503.24053" },
   },
   {
-    id: "embodiedperf",
+    id: "genai-embodied-systems",
     title: "Generative AI in Embodied Systems: System-Level Analysis of Performance, Efficiency and Scalability",
     authors: "Zishen Wan, Jiayi Qian, Yuhang Du, Jason Jabbour, Yilun Du, Yang (Katie) Zhao, Arijit Raychowdhury, Tushar Krishna, Vijay Janapa Reddi",
     venue: "ISPASS", venueFull: "IEEE International Symposium on Performance Analysis of Systems and Software",
