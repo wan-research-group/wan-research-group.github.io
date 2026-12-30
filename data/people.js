@@ -178,13 +178,13 @@ window.PEOPLE = {
     {
       name: "Chenyu Wang", years: "2024-2026",
       background: "M.S., Princeton",
-      highlight: "SLM-Mux (ICLR'26), ArchEval",
+      highlight: "SLM-Mux (ICLR'26), ArchEval, AgentDSE",
       next: "Ph.D., Harvard",
     },
     {
       name: "Yuhang Du", years: "2024-2026",
       background: "B.S., Fudan",
-      highlight: "ReCA (ASPLOS'25), Embodied AI System Characterization (ISPASS'25)",
+      highlight: "ReCA (ASPLOS'25), Embodied AI System Opt (ICCAD'25)",
       next: "Ph.D., UCLA",
     },
     {
